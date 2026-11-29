@@ -1,0 +1,10 @@
+kagglehub[pandas-datasets]
+pandas
+scikit-learn
+matplotlib
+numpy
+plotly
+seaborn
+folium
+country_converter
+jupyter
